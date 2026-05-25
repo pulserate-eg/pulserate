@@ -1,0 +1,44 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="neon-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <linearGradient id="grad-cyan-metal" x1="256" y1="40" x2="256" y2="472" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00ffff" />
+      <stop offset="50%" stop-color="#008888" />
+      <stop offset="100%" stop-color="#003333" />
+    </linearGradient>
+    <linearGradient id="grad-emerald-metal" x1="256" y1="40" x2="256" y2="472" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#50c878" />
+      <stop offset="50%" stop-color="#2d854a" />
+      <stop offset="100%" stop-color="#002200" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Coin Edge (Milling) -->
+  <circle cx="256" cy="256" r="245" stroke="rgba(255, 255, 255, 0.15)" stroke-width="6" stroke-dasharray="2 10" />
+  
+  <!-- Outer Rim -->
+  <circle cx="256" cy="256" r="230" stroke="rgba(255, 255, 255, 0.2)" stroke-width="8" />
+
+  <!-- Left Side of Coin -->
+  <path d="M256 40 A216 216 0 0 0 256 472 V40Z" fill="url(#grad-cyan-metal)" filter="url(#neon-glow)" />
+  
+  <!-- Right Side of Coin -->
+  <path d="M256 40 A216 216 0 0 1 256 472 V40Z" fill="url(#grad-emerald-metal)" filter="url(#neon-glow)" />
+
+  <!-- Decorative Inner Circle (Common on coins) -->
+  <circle cx="256" cy="256" r="190" stroke="rgba(255, 255, 255, 0.05)" stroke-width="2" />
+
+  <!-- Pulse Line (The 'PulseRate' Signature) -->
+  <path d="M140 256 H190 L220 180 L256 332 L292 256 H372" stroke="white" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" filter="url(#neon-glow)" />
+  
+  <!-- Split Shadow (To give depth and avoid 'pill' look) -->
+  <rect x="254" y="40" width="4" height="432" fill="black" opacity="0.4" />
+  <rect x="256" y="40" width="2" height="432" fill="white" opacity="0.1" />
+
+  <!-- Currency Symbol Fragments (Minimalist) -->
+  <path d="M180 200 V230 M170 215 H190" stroke="rgba(255,255,255,0.2)" stroke-width="4" /> <!-- Abstract $ fragment -->
+  <path d="M330 280 C340 280 345 285 345 295 M330 295 H350" stroke="rgba(255,255,255,0.2)" stroke-width="4" /> <!-- Abstract € fragment -->
+</svg>
